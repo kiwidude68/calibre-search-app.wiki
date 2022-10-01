@@ -57,7 +57,8 @@ Instructions will vary by platform, but describing the most common case of Windo
 
 ## Where does it install to?
 
-On **Windows** if you run `install-host.cmd` then all the necessary files will be copied to: `%LOCALAPPDATA%\com.kiwidude.calibre-search\`
+On **Windows** if you run `install-host.cmd` then all the necessary files will be copied to:
+> `%LOCALAPPDATA%\com.kiwidude.calibre-search\`
 
 If you don't like this location you can of course move things around, but you must make sure the registry keys and the paths within the `manifest-*.json` files reflect the location.
 
@@ -74,7 +75,7 @@ A couple of other options I considered (and may yet offer in future) are listed 
 
 It should be said neither of those approaches avoids the need for the registry keys, manifest files and some form of installation step. They just avoid the need for a user to install Python.
 
-## Future without a native application?
+## Could we avoid needing a host application?
 
 This was a suggestion by the calibre creator Kovid Goyal himself on the [MobileRead forums][mobileread-dev-thread-url]. By adding a specific new endpoint to the calibre Content Server, we could have the browser extensions send an http request direct to calibre rather than using the native messaging approach above. The Content Server code would do the equivalent of the Python script above of running a search in calibre.
 
