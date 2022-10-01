@@ -46,7 +46,7 @@ For the current implementation we have a relatively simple Python script, which 
 > 
 > See: https://developer.chrome.com/docs/apps/nativeMessaging/#native-messaging-host-location
 
-## What does the calibre-search-app consist of?
+## What does this app consist of?
 
 Instructions will vary by platform, but describing the most common case of Windows users:
 - `install-host.bat` batch file a user can run (as administrator) to install this app in one step.
