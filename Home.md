@@ -16,7 +16,7 @@ This extension also requires you to download/install:
 - [calibre-search-app host application][calibre-search-app-url] for passing the search text from your browser to calibre.
 - [calibre v5.5 or later][calibre-url] installed and running to display your search results!
 
-# Host Application Installation
+# Host Application installation
 
 ## Why do I need it?
 
