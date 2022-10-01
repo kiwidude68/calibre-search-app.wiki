@@ -93,13 +93,13 @@ Never say never on this approach if time allows or someone else volunteers. I co
 
 ## Configuration Options
 
-### Library Name
+### Library name
 
 This is the same name you see in the calibre application library menu, which is also the same as the folder name your library resides in. You can only search against one library.
 
 e.g. `Calibre Library` or `MyBooks`
 
-### Replace Expressions
+### Replace expressions
 
 These are optional words or regular expressions that you would like to apply to the selected text or hyperlinks to filter out characters before passing the search text to calibre. Add as many expressions as you like, one per line. All replacements are made with a space, and all doubled up spaces are reduced before the search. 
 
@@ -107,7 +107,7 @@ An expression starting with `/` will be interpreted as a regular expression, any
 
 If the simple word replacement is not what you want you can of course write a more specific regular expression. For testing, I suggest a website such as [regex101.com](https://regex101.com/)
 
-### Replace Expression Examples
+### Replace expression examples
 
 If we have the following text selected on a website: `My Super, Amazing Title by Some Author (2022)`
 
