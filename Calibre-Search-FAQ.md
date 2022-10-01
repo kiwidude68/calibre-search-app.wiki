@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 These browser web extensions allow you to perform a search against your local [calibre][calibre-url] library for the selected text or links on a web page. 
 - [calibre-search-chrome][calibre-search-chrome-url] supporting Chrome, Chromium, Edge (v88 or later)
