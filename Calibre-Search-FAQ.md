@@ -9,16 +9,16 @@ The search option is available via:
 - a keyboard shortcut `Ctrl + Q`
 - a toolbar button in the extensions area of your browser (if visible).
 
-## Prerequisites
+# Prerequisites
 
 This extension also requires you to download/install:
 - [Python v3.5 or later][python-url] installed on your `PATH` for the host application below.
 - [calibre-search-app host application][calibre-search-app-url] for passing the search text from your browser to calibre.
 - [calibre v5.5 or later][calibre-url] installed and running to display your search results!
 
-## Host Application Installation
+# Host Application Installation
 
-### Why do I need it?
+## Why do I need it?
 
 In order to pass the search text from your web browser extension to calibre, a **native application** is required in between. This application acts as a proxy between the secure world of your web browser and your desktop computer. You can see this described with a nice diagram in the first link below:
 
@@ -27,7 +27,7 @@ In order to pass the search text from your web browser extension to calibre, a *
 
 For the current implementation we have a relatively simple Python script, which listens for a message from the calibre-search web extension containing the text to search. This Python script can then run a calibre command to display your search results in your library using [URL scheme syntax][calibre-url-scheme-url] added in calibre v5.5.
 
-### How do I install it on Windows?
+## How do I install it on Windows?
 
 1. Download the latest `calibre-search-app-windows.zip`, from the Releases section [here][calibre-search-app-url]
 2. Extract to a temporary folder. e.g. `C:\calibre-search-app-windows\`
@@ -38,7 +38,7 @@ For the current implementation we have a relatively simple Python script, which 
 6. If you see no errors, you can now delete your temporary folder above.
     - The `install-host.bat` has made a copy of itself to a folder in your user profile, so the extracted folder is no longer needed.
 
-### How do I install it on Mac/Linux?
+## How do I install it on Mac/Linux?
 
 **TODO:** Add support/instructions. 
 
@@ -46,7 +46,7 @@ For the current implementation we have a relatively simple Python script, which 
 > 
 > See: https://developer.chrome.com/docs/apps/nativeMessaging/#native-messaging-host-location
 
-### What does the calibre-search-app consist of?
+## What does the calibre-search-app consist of?
 
 Instructions will vary by platform, but describing the most common case of Windows users:
 - `install-host.bat` batch file a user can run (as administrator) to install this app in one step.
@@ -55,13 +55,13 @@ Instructions will vary by platform, but describing the most common case of Windo
 - `calibre-search.cmd` batch file invoked every time you do a search from the extension to run the Python script.
 - `calibre-search.py` Python script that listens for the message from the browser and launches the calibre search.
 
-### Where does it install to?
+## Where does it install to?
 
 On **Windows** if you run `install-host.cmd` then all the necessary files will be copied to: `%LOCALAPPDATA%\com.kiwidude.calibre-search\`
 
 If you don't like this location you can of course move things around, but you must make sure the registry keys and the paths within the `manifest-*.json` files reflect the location.
 
-### Why Python?
+## Why Python?
 
 Could I have chosen a different tech stack? Of course. However as a personal project with Python already installed it was super quick to get up and running.
 
@@ -74,7 +74,7 @@ A couple of other options I considered (and may yet offer in future) are listed 
 
 It should be said neither of those approaches avoids the need for the registry keys, manifest files and some form of installation step. They just avoid the need for a user to install Python.
 
-### Could we avoid a native application in future?
+## Future without a native application?
 
 This was a suggestion by the calibre creator Kovid Goyal himself on the [MobileRead forums][mobileread-dev-thread-url]. By adding a specific new endpoint to the calibre Content Server, we could have the browser extensions send an http request direct to calibre rather than using the native messaging approach above. The Content Server code would do the equivalent of the Python script above of running a search in calibre.
 
@@ -91,15 +91,15 @@ So no need for this application/separate download, no multi-platform issues - so
 
 Never say never on this approach if time allows or someone else volunteers. I could always make it optional in the extensions options pages so a user not wanting to run Content Server could still use this native application approach.
 
-## Configuration Options
+# Configuration options
 
-### Library name
+## Library name
 
 This is the same name you see in the calibre application library menu, which is also the same as the folder name your library resides in. You can only search against one library.
 
 e.g. `Calibre Library` or `MyBooks`
 
-### Replace expressions
+## Replace expressions
 
 These are optional words or regular expressions that you would like to apply to the selected text or hyperlinks to filter out characters before passing the search text to calibre. Add as many expressions as you like, one per line. All replacements are made with a space, and all doubled up spaces are reduced before the search. 
 
@@ -137,7 +137,7 @@ by
 /\([^\)]*\)/g
 /\:|,|\&/g
 ```
-## Translations
+# Translations
 
 I have built support for translations into these extensions, but not as yet provided an easy mechanism for contributors such as a Transifex project. Both the Firefox and Chrome extensions have identical text to be translated, so I will just manually copy the files from one repo to the other.
 
@@ -148,11 +148,11 @@ If you did want to contribute a translation, it is as simple as:
 4. Translate the contents of both the `help.html` and `messages.json` files
 5. Zip up your new locale subfolder and either raise an [Issue][issue-url] attaching the files, or contact `kiwidude` via private message on the [MobileRead][mobile-read-url] forums.
 
-## Credits
+# Credits
 
 - Icon by <a href="https://freeicons.io/profile/75801">Hilmy Abiyyu Asad</a> on <a href="https://freeicons.io">freeicons.io</a>
 
-## Donations
+# Donations
 
 If you enjoy my calibre plugins or extensions, please feel free to show your appreciation!
 
