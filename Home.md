@@ -1,6 +1,6 @@
 ## Introduction
 
-These web extensions allow you to perform a search against your local [calibre][calibre-url] library for the selected text or links on a web page. 
+These browser web extensions allow you to perform a search against your local [calibre][calibre-url] library for the selected text or links on a web page. 
 - [calibre-search-chrome][calibre-search-chrome-url] supporting Chrome, Chromium, Edge (v88 or later)
 - [calibre-search-firefox][calibre-search-firefox-url] supporting Firefox, Waterfox, Thunderbird
 
@@ -40,9 +40,11 @@ For the current implementation we have a relatively simple Python script, which 
 
 ### How do I install it on Mac/Linux?
 
-**TODO:** Add support/instructions. For those knowledgable and impatient it should just be a case of copying the relevant `manifest-*.json` file into the appropriate browser specific subfolder named `com.kiwidude.calibre-search` and replacing the `MANIFESTPATH` token inside those files with the path to execute the python script.
+**TODO:** Add support/instructions. 
 
-See: https://developer.chrome.com/docs/apps/nativeMessaging/#native-messaging-host-location
+> For those knowledgable and impatient it should just be a case of copying the relevant `manifest-*.json` file into the appropriate browser specific subfolder named `com.kiwidude.calibre-search` and replacing the `MANIFESTPATH` token inside those files with the path to execute the python script.
+> 
+> See: https://developer.chrome.com/docs/apps/nativeMessaging/#native-messaging-host-location
 
 ### What does the calibre-search-app consist of?
 
@@ -93,7 +95,7 @@ Never say never on this approach if time allows or someone else volunteers. I co
 
 ### Library Name
 
-This is the same name you see in the calibre application library menu, which is also the same as the folder name your library resides in.
+This is the same name you see in the calibre application library menu, which is also the same as the folder name your library resides in. You can only search against one library.
 
 e.g. `Calibre Library` or `MyBooks`
 
