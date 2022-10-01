@@ -107,7 +107,7 @@ An expression starting with `/` will be interpreted as a regular expression, any
 
 If the simple word replacement is not what you want you can of course write a more specific regular expression. For testing, I suggest a website such as [regex101.com](https://regex101.com/)
 
-### Replace expression examples
+### Examples
 
 If we have the following text selected on a website: `My Super, Amazing Title by Some Author (2022)`
 
