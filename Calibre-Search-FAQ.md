@@ -16,7 +16,7 @@ This extension also requires you to download/install:
 - [calibre-search-app host application][calibre-search-app-url] for passing the search text from your browser to calibre.
 - [calibre v5.5 or later][calibre-url] installed and running to display your search results!
 
-# Host Application installation
+# Host application installation
 
 ## Why do I need it?
 
@@ -75,7 +75,7 @@ A couple of other options I considered (and may yet offer in future) are listed 
 
 It should be said neither of those approaches avoids the need for the registry keys, manifest files and some form of installation step. They just avoid the need for a user to install Python.
 
-## Could we avoid needing a host application?
+## Could we avoid a host application?
 
 This was a suggestion by the calibre creator Kovid Goyal himself on the [MobileRead forums][mobileread-dev-thread-url]. By adding a specific new endpoint to the calibre Content Server, we could have the browser extensions send an http request direct to calibre rather than using the native messaging approach above. The Content Server code would do the equivalent of the Python script above of running a search in calibre.
 
