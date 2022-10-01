@@ -117,7 +117,7 @@ To remove the word `by` from all searches we do, we can add either a simple word
 > `by`
 
 Or we can express it as a case insensitive regular expression like this:
-> `/\bthe\b/gi`
+> `/\bby\b/gi`
 
 Either of those would result in `My Super, Amazing Title Some Author (2022)` being passed to calibre.
 
