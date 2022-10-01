@@ -91,7 +91,7 @@ So no need for this application/separate download, no multi-platform issues - so
 
 Never say never on this approach if time allows or someone else volunteers. I could always make it optional in the extensions options pages so a user not wanting to run Content Server could still use this native application approach.
 
-## Extension Configuration Options
+## Configuration Options
 
 ### Library Name
 
