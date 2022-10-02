@@ -2,7 +2,7 @@
 
 These browser web extensions allow you to perform a search against your local [calibre][calibre-url] library for the selected text or links on a web page. 
 - [calibre-search-chrome][calibre-search-chrome-url] supporting Chrome, Chromium, Edge (v88 or later)
-- [calibre-search-firefox][calibre-search-firefox-url] supporting Firefox, Waterfox, Thunderbird
+- [calibre-search-firefox][calibre-search-firefox-url] supporting Firefox, Waterfox, Thunderbird (v57 or later)
 
 The search option is available via:
 - a right-click context menu for your selected text or a hyperlink.
