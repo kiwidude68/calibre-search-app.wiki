@@ -67,11 +67,13 @@ If you don't like this location you can of course move things around, but you mu
 Could I have chosen a different tech stack? Of course. However as a personal project with Python already installed it was super quick to get up and running.
 
 A couple of other options I considered (and may yet offer in future) are listed below:
+- Build a custom executable using [Golang](https://go.dev/). This would give a very nice small executable, not requiring other runtime support like Python or nodejs. 
+    - **Update** This is actually now implemented, I just need to package it up in a release build for end users.
+    - Some users may freak out over the (unavoidable) Windows antivirus warnings an executable like this can generate.
+    - The Go application does the exact same thing as the Python script, source code is avilable in this repository.
 - Create [nodejs](https://nodejs.org/) scripts, and bundle nodejs with this code. That would negate the need for the user to have Python installed/in their path. 
     - Using Python does avoid the need for putting nodejs binaries in my repo and dealing with OS platform builds.
-- Build a custom executable using [Golang](https://go.dev/). This would give a very nice small executable, not requiring other runtime support like Python or nodejs. 
-    - Would users "trust" an executable over a script they can open and read for themselves?
-    - It would however be a fun personal learning exercise I may yet do.
+
 
 It should be said neither of those approaches avoids the need for the registry keys, manifest files and some form of installation step. They just avoid the need for a user to install Python.
 
