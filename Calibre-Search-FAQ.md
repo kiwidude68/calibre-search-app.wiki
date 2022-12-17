@@ -58,7 +58,7 @@ Instructions will vary by platform, but describing the most common case of Windo
 ## Where does it install to?
 
 On **Windows** if you run `install-host.cmd` then all the necessary files will be copied to:
-> `%LOCALAPPDATA%\com.kiwidude.calibre-search\`
+> `%LOCALAPPDATA%\com.kiwidude.calibre_search\`
 
 If you don't like this location you can of course move things around, but you must make sure the registry keys and the paths within the `manifest-*.json` files reflect the location.
 
