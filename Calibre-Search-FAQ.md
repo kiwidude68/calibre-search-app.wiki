@@ -161,9 +161,9 @@ If you enjoy my calibre plugins or extensions, please feel free to show your app
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)][donate-url]
 
-[paypal.me/kiwicalibre][donate-url]
+[paypal.me/kiwidudeOz][donate-url]
 
-[donate-url]: https://www.paypalme/kiwicalibre
+[donate-url]: https://paypal.me/kiwidudeOz
 
 [calibre-url]: https://calibre-ebook.com/
 [calibre-url-scheme-url]: https://manual.calibre-ebook.com/url_scheme.html
